@@ -1,0 +1,347 @@
+
+[
+    {
+        "category": "Admissions",
+        "question": "How can I apply for admission?",
+        "alternatives": [
+            "How do I get admission?",
+            "What is the admission process?",
+            "How do I complete the college admission application?",
+            "Where is the online admission application form?",
+            "What are the steps to enroll?"
+        ],
+        "answer": "To apply for admission, visit the college's official admission portal and follow the application instructions. For eligibility requirements and application details, contact the admission office."
+    },
+    {
+    "category": "Admissions",
+    "question": "What documents are required for admission?",
+    "alternatives": [
+        "Which documents should I submit for admission?",
+        "What certificates are needed to join the college?",
+        "What should I bring during admission?",
+        "Is an identification proof required for admission?",
+        "What paperwork is needed for college enrollment?"
+    ],
+    "answer": "Students may need academic mark sheets, identification proof, photographs and other documents specified by the admission office."
+},
+    {
+        "category": "Academics",
+        "question": "How can I check my examination results?",
+        "answer": "Students can check their examination results through the college student portal."
+    },
+
+    {
+    "category": "Academics",
+    "question": "How do students submit their assignments?",
+    "answer": "Students should submit their assignments through the method specified by their respective faculty members, such as the college learning portal or in-person submission.",
+    "alternatives": [
+        "How do I submit my assignments?",
+        "Where should I upload my assignments?",
+        "How can I turn in my coursework?",
+        "What is the assignment submission process?"
+    ]
+},
+    {
+        "category": "Fees",
+        "question": "How can I pay my college fees?",
+        "answer": "Students can refer to the college fee portal or contact the accounts office for available payment methods."
+    },
+    {
+        "category": "Facilities",
+        "question": "Does the college have a library?",
+        "answer": "Yes! The college library provides books, academic resources and study spaces for students."
+    },
+    {
+    "category": "Placements",
+    "question": "Does the college provide placement assistance?",
+    "answer": "The placement cell can guide students with career preparation, placement activities and recruitment-related information.",
+    "alternatives": [
+        "Does the college help students get jobs?",
+        "Will the college help me find a job?",
+        "Does the college provide job placement support?",
+        "How does the college help students get placed?",
+        "What career options are available after completing a degree?",
+        "Are there job opportunities for graduating students?",
+        "What career opportunities are available after graduation?"
+    ]
+},
+    {
+        "category": "Campus Life",
+        "question": "Are cultural events conducted in college?",
+        "answer": "College cultural events and student activities provide opportunities to participate, showcase talents and interact with other students."
+    },
+   {
+    "category": "Admissions",
+    "question": "What is the eligibility for admission?",
+    "alternatives": [
+        "Am I eligible to join this college?",
+        "What are the admission requirements?",
+        "What qualifications are needed for admission?",
+        "What academic qualifications do I need to qualify?",
+        "What are the eligibility criteria for different courses?",
+        "I have completed 12th standard. Am I eligible for admission?"
+    ],
+    "answer": "Eligibility requirements depend on the course. Students should check the admission guidelines for the programme they wish to join."
+},
+    {
+        "category": "Admissions",
+    "question": "Can I apply for more than one course?",
+    "alternatives": [
+        "Can I choose multiple courses?",
+        "Is it possible to apply for two programmes?",
+        "Can I submit applications for different courses?",
+        "Am I allowed to select more than one programme?",
+        "Can I have multiple course preferences?"
+    ],
+    "answer": "Please check the admission portal for the available course preferences and application rules."
+    },
+    {
+       "category": "Admissions",
+    "question": "How can I contact the admission office?",
+    "alternatives": [
+        "How do I reach the admission department?",
+        "Where can I find admission office contact details?",
+        "Who should I contact for admission enquiries?",
+        "Is there a phone number for the admission office?",
+        "How can I speak to someone about admissions?"
+    ],
+    "answer": "You can contact the college admission office through the contact details published on the official college website."
+    },
+    {
+        "category": "Academics",
+        "question": "What courses are offered by the college?",
+        "answer": "The college offers various academic programmes. Refer to its official course list for the available programmes."
+    },
+    {
+        "category": "Academics",
+        "question": "Where can I find the academic timetable?",
+        "answer": "Students can check the academic timetable through the college portal or department announcements."
+    },
+    {
+        "category": "Academics",
+        "question": "What happens if I miss an examination?",
+        "answer": "Students should contact their department or examination office to understand the applicable absence and supplementary examination rules."
+    },
+    {
+        "category": "Fees",
+        "question": "Are scholarships available for students?",
+        "answer": "Students can enquire with the scholarship or accounts office about available scholarships and eligibility requirements."
+    },
+    {
+        "category": "Fees",
+        "question": "Can I pay fees in instalments?",
+        "alternatives":["Can I pay my fees every month?"],
+        "answer": "Please contact the accounts office to confirm whether instalment payment options are available."
+    },
+    {
+        "category": "Facilities",
+        "question": "Does the college provide hostel facilities?",
+        "alternatives":["Where can students stay while studying at the college?"],
+        "answer": "Students can contact the college administration to check hostel availability, accommodation details and application procedures."
+    },
+    {
+        "category": "Placements",
+        "question": "Does the college offer internship opportunities?",
+       
+        "answer": "Students can approach the placement cell for information about internship opportunities, recruitment partners and career programmes."
+    },
+    {
+         "category": "Admissions",
+    "question": "How can I check my admission application status?",
+    "alternatives": [
+        "How do I know whether my application is accepted?",
+        "Has my admission application been approved?",
+        "Where can I track my admission application?",
+        "How can I see my application progress?",
+        "How do I know the status of my college admission?"
+    ],
+    "answer": "You can check your application status through the college admission portal or contact the admission office."
+    },
+    {
+        "category": "Academics",
+        "question": "How can I contact my faculty?",
+        "answer": "Students can contact faculty members through their department or official college communication channels."
+    },
+    {
+        "category": "Academics",
+        "question": "Are study materials provided to students?",
+        "answer": "Study materials may be shared by faculty through classroom sessions, department platforms or learning portals."
+    },
+    {
+        "category": "Academics",
+        "question": "What is the attendance requirement?",
+        "answer": "Students should refer to the college attendance policy or contact their department for the minimum attendance requirement."
+    },
+    {
+        "category": "Fees",
+        "question": "Where can I get my fee receipt?",
+        "answer": "Students can download their fee receipts from the payment portal or request assistance from the accounts office."
+    },
+    {
+        "category": "Fees",
+        "question": "Whom should I contact for fee-related issues?",
+        "answer": "You should contact the college accounts office for fee payment queries, receipts and other financial concerns."
+    },
+    {
+        "category": "Facilities",
+        "question": "Are computer laboratories available?",
+        "answer": "Students can access department computer laboratories for practical sessions and academic activities according to the timetable."
+    },
+    {
+        "category": "Facilities",
+        "question": "Is Wi-Fi available on campus?",
+        "answer": "Students can contact the college IT support team or administration for information about campus Wi-Fi access."
+    },
+    {
+        "category": "Placements",
+        "question": "How can I prepare for campus placements?",
+        "answer": "Students can prepare by practising aptitude, programming, communication skills and technical interviews."
+    },
+    {
+        "category": "Campus Life",
+        "question": "Are students allowed to join clubs?",
+        "answer": "Students can participate in available college clubs and student organisations based on their interests."
+    },
+    {  
+        "category": "Admissions",
+    "question": "Can I cancel my admission?",
+    "alternatives": [
+        "How do I withdraw my admission?",
+        "Is it possible to cancel my college seat?",
+        "What is the admission cancellation procedure?",
+        "Can I withdraw after getting admitted?",
+        "How can I discontinue my admission process?"
+    ],
+    "answer": "Students who wish to cancel their admission should contact the admission office and follow the official cancellation procedure."
+    },
+    {
+        "category": "Academics",
+        "question": "Are practical laboratory sessions conducted?",
+        "answer": "Yes, practical sessions are part of relevant academic programmes and are conducted according to the department timetable."
+    },
+    {
+        "category": "Academics",
+        "question": "How can I apply for a leave of absence?",
+        "answer": "Students should inform their faculty advisor or department and follow the college leave application procedure."
+    },
+    {
+        "category": "Fees",
+        "question": "Is the examination fee separate from tuition fees?",
+        "answer": "Examination fee details depend on the college fee policy. Students should check the latest fee notice or contact the accounts office."
+    },
+    {
+        "category": "Facilities",
+        "question": "Does the college have sports facilities?",
+        "answer": "Students can contact the physical education department to learn about available sports facilities and activities."
+    },
+    {
+        "category": "Facilities",
+        "question": "Is there a canteen on campus?",
+        "answer": "Students can check with the college administration for information about campus dining and canteen facilities."
+    },
+    {
+        "category": "Placements",
+        "question": "Are placement training sessions conducted?",
+        "answer": "Placement preparation may include aptitude practice, technical training, communication development and interview preparation."
+    },
+    {
+        "category": "Placements",
+        "question": "Can students apply for internships outside campus?",
+        "answer": "Students can explore external internship opportunities and should follow their department's applicable internship guidelines."
+    },
+    {
+        "category": "Campus Life",
+        "question": "Are technical events conducted in college?",
+        "answer": "Students can participate in technical events such as workshops, coding competitions, seminars and project activities when organised."
+    },
+    {
+        "category": "Campus Life",
+        "question": "Can I participate in college cultural programmes?",
+        "answer": "Yes, students can look out for cultural programme announcements and registration details shared by the college."
+    },
+    {
+    "category": "Admissions",
+    "question": "When will the admission process begin?",
+    "alternatives": [
+        "When will college admissions open?",
+        "What is the admission starting date?",
+        "When can I start applying for admission?",
+        "Has the admission registration started?",
+        "When will applications for the new academic year begin?"
+    ],
+    "answer": "Admission dates vary by academic year and programme. Students should check the official admission announcements for the latest schedule."
+},
+    {
+        "category": "Academics",
+        "question": "How can I get my academic certificates?",
+        "answer": "Students can contact the academic office or examination section to request certificates and understand the application procedure."
+    },
+    {
+        "category": "Academics",
+        "question": "Are extra classes conducted for students?",
+        "answer": "Departments may arrange additional classes or academic support sessions when required."
+    },
+    {
+        "category": "Fees",
+        "question": "What should I do if my online fee payment fails?",
+        "answer": "Check your payment status before trying again. If the amount was deducted but payment is not confirmed, contact the accounts office with your transaction details."
+    },
+    {
+        "category": "Facilities",
+        "question": "Is medical assistance available on campus?",
+        "answer": "Students should contact the college administration for information about available medical assistance and emergency support."
+    },
+    {
+        "category": "Facilities",
+        "question": "How can I access the college library?",
+        "answer": "Students can check library membership, access rules and borrowing procedures with the library staff."
+    },
+    {
+        "category": "Placements",
+        "question": "Can students attend multiple placement drives?",
+        "answer": "Placement participation rules depend on the college placement policy. Students should check the guidelines issued by the placement cell."
+    },
+    {
+        "category": "Placements",
+        "question": "What skills are important for placements?",
+        "answer": "Programming, problem-solving, aptitude, communication and technical knowledge are useful skills for placement preparation."
+    },
+    {
+        "category": "Campus Life",
+        "question": "Are there student volunteer opportunities?",
+        "answer": "Students can look for volunteering opportunities through college clubs, events and student organisations."
+    },
+    {
+        "category": "Campus Life",
+        "question": "Can students organise events?",
+        "answer": "Students can approach the relevant faculty coordinators or student clubs to propose and organise activities according to college guidelines."
+    },
+    {
+        "category": "Campus Life",
+        "question": "Are workshops conducted for students?",
+        "answer": "Workshops may be organised by departments and student clubs to help students explore technical and non-technical topics."
+    },
+    {
+        "category": "Campus Life",
+        "question": "How can I join a college club?",
+        "answer": "Students can check club announcements, contact the club coordinators and participate in recruitment or registration activities."
+    },
+    {
+        "category": "Facilities",
+        "question": "Whom should I contact if I lose something on campus?",
+        "answer": "You can report lost belongings to the college office, security desk or designated lost-and-found contact."
+    },
+    {
+    "category": "Campus Life",
+    "question": "What extracurricular activities can students participate in?",
+    "answer": "Students can explore extracurricular activities such as college clubs, cultural programmes, technical events, workshops and volunteering opportunities. They can check college announcements for available activities and registration details.",
+    "alternatives": [
+        "What activities can I participate in outside classes?",
+        "What can students do apart from academics?",
+        "Are there extracurricular activities in college?",
+        "How can I get involved in campus activities?"
+    ]
+}
+
+
+]
