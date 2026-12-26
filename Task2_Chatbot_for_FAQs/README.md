@@ -79,7 +79,7 @@ DoubtBot/
 ### 1. Clone the repository
 
 ```bash
-git clone [YOUR_GITHUB_REPOSITORY_URL](https://github.com/DD1370/CodeAlpha_Artificial_Intelligence/tree/main/Task2_Chatbot_for_FAQs)
+git clone https://github.com/DD1370/CodeAlpha_Artificial_Intelligence.git
 ```
 
 ### 2. Navigate to the backend folder
